@@ -20,3 +20,12 @@ Committing: (committing local changes to the current chance in the repo)
 
 recommend using the visual way, right click on folder, commit
 
+
+mvn commands:
+
+Every command starts with 'mvn'
+
+'package' - builds/packages the project
+'-U' - force updates all dependencies
+'-DskipTests' - skips all JUnit tests
+'clean' - cleans target folder, should be used with every package
