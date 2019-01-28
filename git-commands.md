@@ -1,22 +1,22 @@
-Stashing changes:
+Stashing changes: (for saving changes before switching branches)
 
 git stash save (saves working changes in a temporary spot so you can pull/switch branches/etc)
 
 git stash pop (restore stash changes)
 
-Cloning:
+Cloning: (copying the master branch from the repository)
 
 git clone (ctrl+v link)
 
-Switching Branches:
+Switching Branches: (switching branches)
 
 git checkout (branch name)
 
-Pull:
+Pull: (pulling changes from the current branch from the repo)
 
 git pull
 
-Committing:
+Committing: (committing local changes to the current chance in the repo)
 
 recommend using the visual way, right click on folder, commit
 
