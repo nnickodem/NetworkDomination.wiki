@@ -1,3 +1,5 @@
+Animation github: https://github.com/LazoCoder/Playground-for-Java-Graphics
+
 Game ideas:
 
 -Spoofing
