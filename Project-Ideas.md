@@ -26,3 +26,5 @@ The attack speed could be 2.  This means that even with the fastest device, atta
 I was thinking 10, 15, and 25
 An average device would take 15 seconds to fill up from depletion, assuming it's not actively attacking.
 While this does sound slow, keep in mind that the goal of the game is to control several devices.  Also, a fully upgraded average device would only take 10 seconds to fill up.
+### In-Level Currency
+Servers with 25 capacity (or more?) once they get max capacity over full capacity, they generate an in-level currency point.
