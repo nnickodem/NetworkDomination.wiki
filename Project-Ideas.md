@@ -17,3 +17,11 @@ Game ideas:
 Back-end ideas:
 
 draw level from 2d-array, store in text file as such
+### Speed
+Devices should have three different speed levels: 5, 4, 3 with 5 being the slowest.
+The game could tick five times per second.  Slower devices, speed 5, would generate a new packet every second (tick_value % speed == 0)
+Having these three speeds would enable slight advantage, without breaking the game.  The fastest speed will be almost, but not quite, twice as fast as the slowest.
+The attack speed could be 2.  This means that even with the fastest device, attacking would slowly deplete resources (making the max_packet value have a purpose).
+### Max packet values
+I was thinking 10, 15, and 25
+An average device would take 15 seconds to fill up from depletion, assuming it's not actively attacking.
