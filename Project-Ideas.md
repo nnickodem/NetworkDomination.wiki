@@ -30,3 +30,7 @@ An average device would take 15 seconds to fill up from depletion, assuming it's
 While this does sound slow, keep in mind that the goal of the game is to control several devices.  Also, a fully upgraded average device would only take 10 seconds to fill up.
 ### In-Level Currency
 Servers with 25 capacity (or more?) once they get max capacity over full capacity, they generate an in-level currency point.
+
+## Device Types
+### Routers
+Packets should be able to cross without stopping at, but are slowed if the packets don't belong the same person that owns the router.
