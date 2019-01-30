@@ -1,5 +1,3 @@
-![Firewall starter](https://i.postimg.cc/ZnSFR3gx/firewall-starter.jpg)
-
 Game ideas:
 
 -Spoofing
