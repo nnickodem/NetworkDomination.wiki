@@ -1,0 +1,5 @@
+## Tutorial Levels
+### Tutorial Level One
+The objective of the first tutorial level is to teach the player a few basic.  In the tutorial level there are two PCs connected to a switch, which is also connected to a small server.  The objective of the level will be to take the server (shown in Figure 1 at the top of the screen).  If the player tries to attack the server directly, it will fail, as the switch does not allow packets from the player's PC to the server.  If the player tries to take the switch first, they will be unable to complete the take-over, as the switch has the same packet generation speed, but a larger max-packet count.  The way to win, then, is for the player to take the second PC, which the switch should not block access to, and then use both PCs to take the switch.  Once the switch is under player control, the player can then take the small server, completing the first tutorial level.
+![Figure 1: First Tutorial Level](https://i.postimg.cc/GpDkHST8/tut-lvl-1.png)
+Figure 1
