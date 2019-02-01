@@ -24,3 +24,5 @@ The standard type of packet to use in attacks.  Botnet malware packets are used 
 Used to discover hidden devices on the network.
 ### Crypto-Jacking
 Can only be sent out by PCs.  Can only be used on devices already taken over by Botnet Malware.  Once a device has been converted to a crypto-mining device, it can do nothing else (routers no longer slow enemy packets, firewalls no longer drop enemy packets, and the device can not perform any type of attack).  
+### SYN-Flood
+This is a defensive packet that can not be used to take over other devices.  However, for every packet subtracted from the host device, two of these are sent out, and can be used to cause collisions on the ethernet connections.
