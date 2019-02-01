@@ -1,1 +1,4 @@
-.
+### 2/1/19
+**User Story 1:** As a player, I'd like to play a campaign, instead of just individual-stand-alone levels, because it provides more interesting and long-term goals to achieve.  To demonstrate completion, a small story with individual levels and a level map will be able to be shown.
+
+**User Story 2:**  As a developer, I would like a clear definition of the different objects so that there is less ambiguity when trying to write code.  To demonstrate completion, there should be a wiki page explaining what the different objects are and how they act, as well as a wiki page for UML diagrams.
