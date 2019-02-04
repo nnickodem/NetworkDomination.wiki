@@ -1,3 +1,21 @@
+## **02/04/2019 Entry:**
+
+**What did I do?**
+
+I completed the game piece graphics.
+
+**What will I do?**
+
+Work on dynamically loading the visual side of the levels or creating game object classes.
+
+**Is anything blocking me?**
+
+Initial iterations of game level visuals and animations
+
+**Chance of completion?**
+
+90%
+
 ## **02/01/2019 Entry:**
 
 **User Stories**
