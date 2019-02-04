@@ -19,6 +19,10 @@ Game ideas:
 Back-end ideas:
 
 draw level from 2d-array, store in text file as such
+
+### Handler
+Needs a function that checks the stealth value of each object.  On levels where there are alarms that will trigger an incident response and for bypassing a firewall's ability to intercept packets, the handler (which manages the attacking aspect) needs to check the stealth values of the packets.
+
 ### Speed
 Devices should have three different speed levels: 5, 4, 3 with 5 being the slowest.
 The game could tick five times per second.  Slower devices, speed 5, would generate a new packet every second (tick_value % speed == 0)
