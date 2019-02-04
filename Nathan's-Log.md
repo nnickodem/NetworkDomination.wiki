@@ -4,12 +4,18 @@
 
 As a developer, I want the visual level to be dynamically generated so that I don't have to hard code every one, significantly increasing scalability.
 
+Confirmation: Level is loaded from a level file and is not hard coded
+
 1 Week
 
 As a player, I want the game piece graphics to be easily identifiable and recognizable so that I know what is what and who owns it.
 
+Confirmation: Game piece graphics are created, recognizable, and easily changeable for different teams
+
 2 Weeks
 
 As a developer, I would like comprehensive logging so I can more easily track down the source of any code-related problem.
+
+Confirmation: Logging is set up and functional
 
 1 Day
