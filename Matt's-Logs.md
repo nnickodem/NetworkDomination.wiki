@@ -13,8 +13,10 @@ Estimation: 2 Weeks
 
 # 2/4/2019 Log
 ## What I worked on?
-I have designed the base framework for the tutorial level design, incorporated the pictures representing each type of device, fixed a bug for closing out of the program, and created a function for scaling the size of an image when put into the level.
+I have designed the base framework for the tutorial level design, incorporated the pictures representing each type of device, fixed a bug for closing out of the program, and created a function for scaling the size of an image when put into the level. I also designed a base main menu screen.
 ## What will I work on?
 I will continue to design the tutorial level so we can have a base framework for implementing the logic of the actual game.
+## Is anything blocking me?
+Nothing is currently blocking me with designing the GUI.
 ## Percentage chance that we will finish on time?
 50%
