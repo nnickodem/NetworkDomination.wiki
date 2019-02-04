@@ -10,3 +10,11 @@ User Story #2: As a player I'd like to see a variety of distinct levels to keep 
 Confirmation: There will be a level progression system as the player completes a level. The game will start with a tutorial level and then proceed to go on to the first level of the game.
 
 Estimation: 2 Weeks
+
+# 2/4/2019 Log
+## What I worked on?
+I have designed the base framework for the tutorial level design, incorporated the pictures representing each type of device, fixed a bug for closing out of the program, and created a function for scaling the size of an image when put into the level.
+## What will I work on?
+I will continue to design the tutorial level so we can have a base framework for implementing the logic of the actual game.
+## Percentage chance that we will finish on time?
+50%
