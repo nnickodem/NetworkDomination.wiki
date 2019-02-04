@@ -1,1 +1,1 @@
-![Network_Device and Packet Abstract classes](https://i.postimg.cc/pVqL4yHc/UMLs.png)
+![Network_Device and Packet Abstract classes](https://i.imgur.com/GTSN8kQ.png)
