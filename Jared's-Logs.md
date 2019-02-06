@@ -5,4 +5,10 @@ Confirmation: Show a button that saves your progress and then load the save to e
 ### * As a player, I would like my packets to have animation, so I can see which direction my packets are moving. (2 Weeks)
 Confirmation: Show the animation of the packets moving from one device to another.
 
+# Jared's Logs
+### Feb 6
+What I did: Focused on animation for the packets and having them move from one coordinate to the next.
+What I will do: Create multiple packets that move in a line for better animation.
+Anything blocking me: Nothing
+Percent chance of completion: 70%
 
