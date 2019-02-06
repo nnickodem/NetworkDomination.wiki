@@ -1,3 +1,21 @@
+## **02/06/2019 Entry:**
+
+**What did I do?**
+
+I updated some of the game object classes, and wrote the game handler class.
+
+**What will I do?**
+
+Continue updating the game object classes, work on dynamically generating visual level
+
+**Is anything blocking me?**
+
+No
+
+**Chance of completion?**
+
+90%
+
 ## **02/04/2019 Entry:**
 
 **What did I do?**
