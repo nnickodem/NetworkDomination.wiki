@@ -24,9 +24,9 @@ Nothing is currently blocking me with designing the GUI.
 # 2/6/2019 Log
 ## What I worked on?
 I successfully translated the code I wrote for the layoutmanager GUI interface. I switched it from using GridBagConstraints and GridBagLayout to use a custom layout which incorporates coordinates to make it easier for animation to work.
-##What will I work on?
+## What will I work on?
 I will continue to work on the tutorial level design so we can have a base framework of the game. This includes onclick listeners for the objects, connecting the objects with lines, etc..
-##Is anything blocking me?
+## Is anything blocking me?
 Nothing is currently blocking me with designing the GUI
 ## Percentage chance that we will finish on time?
 50%
