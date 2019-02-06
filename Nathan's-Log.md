@@ -10,7 +10,7 @@ Continue updating the game object classes, work on dynamically generating visual
 
 **Is anything blocking me?**
 
-No
+First iteration of the animations
 
 **Chance of completion?**
 
