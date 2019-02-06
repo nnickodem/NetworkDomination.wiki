@@ -8,7 +8,10 @@ Confirmation: Show the animation of the packets moving from one device to anothe
 # Jared's Logs
 ### Feb 6
 What I did: Focused on animation for the packets and having them move from one coordinate to the next.
+
 What I will do: Create multiple packets that move in a line for better animation.
+
 Anything blocking me: Nothing
+
 Percent chance of completion: 70%
 
