@@ -12,3 +12,11 @@ Get a foundation for the campaign laid out.
 Nothing
 ### What percent chance the team completes the sprint stories?
 70%
+
+## 2/6/19
+### What did I do?
+Outlined the foundation for the campaign.  It's in the wiki in the new "Campaign" page.
+### What will I do?
+Design the level specifics and upload the diagrams.  I'd also like to work on some code, but I need to talk with Nathan and Fruechte on what has been done (will be on Discord).
+### What percent chance the team completes the sprint stories?
+60%
