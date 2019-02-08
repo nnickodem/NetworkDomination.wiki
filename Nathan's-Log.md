@@ -1,3 +1,21 @@
+## **02/08/2019 Entry:**
+
+**What did I do?**
+
+Dynamic level generation.
+
+**What will I do?**
+
+Clean up dynamic level generation, work on save file, maybe work on game object classes?
+
+**Is there anything blocking me?**
+
+First iteration of animations
+
+**Chance of completion?**
+
+90%
+
 ## **02/06/2019 Entry:**
 
 **What did I do?**
