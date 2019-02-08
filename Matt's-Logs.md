@@ -30,3 +30,13 @@ I will continue to work on the tutorial level design so we can have a base frame
 Nothing is currently blocking me with designing the GUI
 ## Percentage chance that we will finish on time?
 50%
+
+# 2/8/2019 Log
+## What I worked on?
+I created a base template for an onClick listener for the network device images. The buttons on the panel will be linked to the animation functions for our project.
+## What will I work on?
+I will continue to work on the tutorial level design so we have a base idea of how the game will work. I will design the level in a way where it looks good for the user that is playing the level.
+## Is anything blocking me?
+Nothing is currently blocking me with designing the GUI.
+## Percentage chance that we will finish on time?
+50%
