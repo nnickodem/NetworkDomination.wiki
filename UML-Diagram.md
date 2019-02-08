@@ -1,1 +1,1 @@
-![Network_Device and Packet Abstract classes](https://imgur.com//Pfd7sqQ)
+![Network_Device and Packet Abstract classes](https://i.imgur.com/UiuBbra.png)
