@@ -20,3 +20,11 @@ Outlined the foundation for the campaign.  It's in the wiki in the new "Campaign
 Design the level specifics and upload the diagrams.  I'd also like to work on some code, but I need to talk with Nathan and Fruechte on what has been done (will be on Discord).
 ### What percent chance the team completes the sprint stories?
 60%
+
+## 2/8/19
+### What did I do?
+I started on my previous goal as mentioned in 2/6/19.
+### What will I do?
+I will finish my goal as mentioned in 2/6/19.
+### What percent chance the team completes the sprint stories?
+60%
