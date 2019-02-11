@@ -6,6 +6,17 @@ Confirmation: Show a button that saves your progress and then load the save to e
 Confirmation: Show the animation of the packets moving from one device to another.
 
 # Jared's Logs
+
+### Feb 11
+What I did: Worked on moving packets with backwards coordinates and trying to implement github code
+
+What I will do: Work on the the save file and loading it back in.
+
+Anything blocking me: Github
+
+Percent chance of completion: 70%
+
+
 ### Feb 6
 What I did: Focused on animation for the packets and having them move from one coordinate to the next.
 
