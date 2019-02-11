@@ -49,4 +49,4 @@ I will work on further completing the first tutorial level and implement a key l
 ## Is anything blocking me?
 Nothing is currently blocking me with designing the GUI.
 ## Percentage chance that we will finish on time?
-50%
+35%
