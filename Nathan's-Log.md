@@ -1,3 +1,21 @@
+## **02/11/2019 Entry:**
+
+**What did I do?**
+
+Loading the level by a level file
+
+**What will I do?**
+
+Clean up dynamic level aspects, perhaps start work on game logic
+
+**Is there anything blocking me?**
+
+First iteration of animations
+
+**Chance of completion?**
+
+70%
+
 ## **02/08/2019 Entry:**
 
 **What did I do?**
