@@ -40,3 +40,13 @@ I will continue to work on the tutorial level design so we have a base idea of h
 Nothing is currently blocking me with designing the GUI.
 ## Percentage chance that we will finish on time?
 50%
+
+# 2/11/2019 Log
+## What I worked on?
+I cleaned up how the onClick Listener works and added a split panel to the jpanel which allows for upgrade buttons and packet animation buttons.
+## What will I work on?
+I will work on further completing the first tutorial level and implement a key listener when the user hits the escape key to show a pop up jpanel.
+## Is anything blocking me?
+Nothing is currently blocking me with designing the GUI.
+## Percentage chance that we will finish on time?
+50%
