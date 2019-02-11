@@ -28,3 +28,13 @@ I started on my previous goal as mentioned in 2/6/19.
 I will finish my goal as mentioned in 2/6/19.
 ### What percent chance the team completes the sprint stories?
 60%
+
+## 2/11/19
+### What did I do?
+Draw up the levels for the campaign.
+### What will I do?
+Create diagrams for them, upload them to wiki, do a write-up for them.
+### What is stopping me?
+Nothing
+### What percent chance the team completes the sprint stories?
+50%
