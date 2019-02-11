@@ -18,6 +18,12 @@ git pull
 
 Committing: (committing local changes to the current chance in the repo)
 
+*ORDER OF SAVING THINGS IN GIT*
+
+1. commit
+2. push
+3. pull request
+
 recommend using the visual way, right click on folder, commit
 
 
