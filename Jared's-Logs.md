@@ -7,6 +7,16 @@ Confirmation: Show the animation of the packets moving from one device to anothe
 
 # Jared's Logs
 
+### Feb 13
+What I did: Implementing Animation into the level and moving packets with the button.
+
+What I will do: Finish implementing code into level
+
+Anything blocking me: Nothing
+
+Percent chance of completion: 80%
+
+
 ### Feb 11
 What I did: Worked on moving packets with backwards coordinates and trying to implement github code
 
