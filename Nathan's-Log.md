@@ -10,7 +10,7 @@ Assist with animation implementation, maybe work on game object classes
 
 **Is there anything blocking me?**
 
-First iteration of animations
+nothing
 
 **Chance of completion?**
 
