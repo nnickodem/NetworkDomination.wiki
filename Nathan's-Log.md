@@ -1,3 +1,21 @@
+## **02/13/2019 Entry:**
+
+**What did I do?**
+
+added bimap support, first iteration of packet counters
+
+**What will I do?**
+
+Assist with animation implementation, maybe work on game object classes
+
+**Is there anything blocking me?**
+
+First iteration of animations
+
+**Chance of completion?**
+
+90%
+
 ## **02/11/2019 Entry:**
 
 **What did I do?**
