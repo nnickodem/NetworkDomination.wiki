@@ -38,3 +38,13 @@ Create diagrams for them, upload them to wiki, do a write-up for them.
 Nothing
 ### What percent chance the team completes the sprint stories?
 50%
+
+## 2/13/19
+### What did I do?
+Create level diagrams and upload them to the wiki.  Included a description of each level on the wiki as well.
+### What will I do?
+Finish up Tutorial_Final level, and help program game object classes.
+### What is stopping me?
+Nothing.  I am the unstoppable force.
+### What percent chance the team completes the sprint stories?
+50%
