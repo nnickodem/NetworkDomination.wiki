@@ -50,3 +50,13 @@ I will work on further completing the first tutorial level and implement a key l
 Nothing is currently blocking me with designing the GUI.
 ## Percentage chance that we will finish on time?
 35%
+
+# 2/13/2019
+## What I worked on?
+I created the keyboard listener for creating a pop up menu for a pause menu when you hit the escape button. The panel has 3 buttons for exiting the game, returning to the main menu, and saving the game.
+## What will I work on?
+I will work on converting my level to the dynamic level generator.
+## Is anything blocking me?
+Nothing is currently blocking me with converting my level dynamically.
+## Percentage chance that we will finish on time?
+40% 
