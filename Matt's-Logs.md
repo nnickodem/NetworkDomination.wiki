@@ -62,7 +62,7 @@ Nothing is currently blocking me with converting my level dynamically.
 40% 
 
 # 2/15/2019
-I merged my code with Nathan's dynamic level loader and added a different functionality to the side panel with the upgrade and level buttons.
+I merged my code with Nathan's dynamic level loader and added a different functionality to the side panel with the upgrade and level buttons. The buttons are now disabled/enabled depending on what device you click.
 # What will I work on?
 I am going to comment the function with my code, disable the botnet packet from the switch, and play around with the team feature to make sure when someone selects a device, they actually own it.
 # Is there anything blocking me?
