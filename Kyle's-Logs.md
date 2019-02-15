@@ -48,3 +48,13 @@ Finish up Tutorial_Final level, and help program game object classes.
 Nothing.  I am the unstoppable force.
 ### What percent chance the team completes the sprint stories?
 50%
+
+## 2/15/19
+### What did I do?
+Finish the campaign.
+### What will I do?
+Code up the basic objects for network devices and packets.
+### What is stopping me?
+Nothing.
+### What percent chance the team completes the sprint stories?
+100%
