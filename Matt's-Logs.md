@@ -62,3 +62,10 @@ Nothing is currently blocking me with converting my level dynamically.
 40% 
 
 # 2/15/2019
+I merged my code with Nathan's dynamic level loader and added a different functionality to the side panel with the upgrade and level buttons.
+# What will I work on?
+I am going to comment the function with my code, disable the botnet packet from the switch, and play around with the team feature to make sure when someone selects a device, they actually own it.
+# Is there anything blocking me?
+Nothing is currently blocking me with my changes.
+# Percentage chance that we will finish on time?
+70%
