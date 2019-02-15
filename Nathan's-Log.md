@@ -2,6 +2,24 @@
 
 **What did I do?**
 
+made new firewall icon
+
+**What will I do?**
+
+assist with animation implementation if necessary, comment code
+
+**Is there anything blocking me?**
+
+nothing
+
+**Chance of completion?**
+
+90%
+
+## **02/13/2019 Entry:**
+
+**What did I do?**
+
 added bimap support, first iteration of packet counters
 
 **What will I do?**
