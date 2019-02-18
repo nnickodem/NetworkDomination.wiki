@@ -62,10 +62,21 @@ Nothing is currently blocking me with converting my level dynamically.
 40% 
 
 # 2/15/2019
+## What I worked on?
 I merged my code with Nathan's dynamic level loader and added a different functionality to the side panel with the upgrade and level buttons. The buttons are now disabled/enabled depending on what device you click.
-# What will I work on?
+## What will I work on?
 I am going to comment the function with my code, disable the botnet packet from the switch, and play around with the team feature to make sure when someone selects a device, they actually own it.
-# Is there anything blocking me?
+## Is there anything blocking me?
 Nothing is currently blocking me with my changes.
-# Percentage chance that we will finish on time?
+## Percentage chance that we will finish on time?
+70%
+
+# 2/18/2019
+## What I worked on?
+I integrated my code with Nathan's dynamic level loader and added functionality for sending packets from only your team's selected devices.
+## What will I work on?
+I will clean up my code and finish integrating it with everybody else's changes.
+## Is there anything blocking me?
+Nothing is currently blocking me with my changes.
+## Percentage chance that we will finish on time?
 70%
