@@ -7,7 +7,8 @@ Estimation: 1 Week
 
 User Story #2: As a player I'd like to see a variety of distinct levels to keep the game interesting, longer.
 
-Confirmation: There will be a level progression system as the player completes a level. The game will start with a tutorial level and then proceed to go on to the first level of the game.
+Confirmation: There will be a level progression system as the player completes a level. The game will start with a tutorial level which has the base layout of how the levels will work.
+
 
 Estimation: 2 Weeks
 
