@@ -1,3 +1,6 @@
+### Master Packets
+Instead of creating many packets, have each team (with its own object), contain a master packet which will hold the stats (such as stealth) for that type in the game, and then reference the master packet.
+
 Animation github: https://github.com/LazoCoder/Playground-for-Java-Graphics
 
 Game ideas:
