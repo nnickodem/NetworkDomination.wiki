@@ -1,4 +1,4 @@
-### Network Devices UMLS
-![Network Devices UMLS](https://i.imgur.com/oNSg8ni.png)
-
-![Network_Device and Packet Abstract classes](https://i.imgur.com/UiuBbra.png)
+### Network Devices UMLs
+![Network Devices UMLs](https://i.imgur.com/JTZgEHr.png)
+### Packet UMLs
+![Packet UMLs](https://i.imgur.com/9arh7Cu.png)
