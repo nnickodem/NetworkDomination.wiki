@@ -1,3 +1,17 @@
+## **Sprint 2 User Stories:**
+
+As a developer, I want the game logic packaged into neat, identifiable functions/classes so that I can easily find and alter parts of the logic.
+
+Confirmation: Game functions (i.e. packet numbers update, basic network devices abilities are implemented, etc)
+
+Estimated Time: 2 weeks
+
+As a Developer, I want the Network Devices to have dynamically loaded information so that I don't have to manually import each Network Device's information.
+
+Confirmation: All network device information is dynamically loaded upon reading the save file.
+
+Estimated Time: 1 week
+
 ## **02/15/2019 Entry:**
 
 **What did I do?**
