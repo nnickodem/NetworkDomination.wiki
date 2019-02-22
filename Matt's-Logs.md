@@ -82,7 +82,7 @@ Nothing is currently blocking me with my changes.
 ## Percentage chance that we will finish on time?
 70%
 
-#Sprint 2 User Stories
+# Sprint 2 User Stories
 User Story #1: As a player, I would like each network device to be able to send unique types of packets and only be able to send packets from my team's devices so that each network device has a unique purpose in the full game.
 
 Confirmation: When any given device is selected, the appropriate buttons are enabled for sending packets. 
