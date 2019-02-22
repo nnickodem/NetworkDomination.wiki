@@ -58,3 +58,14 @@ Code up the basic objects for network devices and packets.
 Nothing.
 ### What percent chance the team completes the sprint stories?
 100%
+
+#Sprint 2
+###User Story 1:
+**Time:** One Week
+**User Story:** As a player, I would like to be able to send packets from device to a destination device through other devices on the network.
+**Demonstrate Completeness:** Packets should be able to cross devices using the shortest path.
+
+###User Story 2:
+**Time:** Two weeks
+**User Story:** As a player, I'd like to have the ability to be able to accumulate in-game currency to purchase updates, and something to hold inter-level updates and currencies.
+**Demonstrate Completeness:** Show that the player can save up in game currency to upgrade their devices, as well as the ability to spend crypto-currencies between levels to upgrade their packets.
