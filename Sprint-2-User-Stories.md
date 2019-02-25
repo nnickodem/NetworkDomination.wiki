@@ -1,3 +1,16 @@
+# Nathan's User Story
+As a developer, I want the game logic packaged into neat, identifiable functions/classes so that I can easily find and alter parts of the logic.
+
+Confirmation: Game functions (i.e. packet numbers update, basic network devices abilities are implemented, etc)
+
+Estimated Time: 2 weeks
+
+As a Developer, I want the Network Devices to have dynamically loaded information so that I don't have to manually import each Network Device's information.
+
+Confirmation: All network device information is dynamically loaded/generated upon reading the save file.
+
+Estimated Time: 1 week
+
 # Matt's User Story
 User Story #1: As a player, I would like each network device to be able to send unique types of packets and only be able to send packets from my team's devices so that each network device has a unique purpose in the full game.
 
