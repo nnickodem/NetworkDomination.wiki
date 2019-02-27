@@ -29,3 +29,14 @@ User Story #3: As a player, I want to be able to select a device and then select
 Confirmation: The user will be able to select the target device that the currently selected network device will send the required packets to.
 
 Estimation: 1 week
+
+# Kyle
+### User Story 1:
+**Time:** One Week <br>
+**User Story:** As a player, I would like to be able to send packets from device to a destination device through other devices on the network.<br>
+**Demonstrate Completeness:** Packets should be able to cross devices using the shortest path.<br>
+
+### User Story 2:
+**Time:** Two weeks<br>
+**User Story:** As a player, I'd like to have the ability to be able to accumulate in-game currency to purchase updates, and something to hold inter-level updates and currencies.<br>
+**Demonstrate Completeness:** Show that the player can save up in game currency to upgrade their devices, as well as the ability to spend crypto-currencies between levels to upgrade their packets.
