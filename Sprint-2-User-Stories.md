@@ -7,7 +7,7 @@ Estimated Time: 2 weeks
 
 As a Developer, I want the Network Devices to have dynamically loaded information so that I don't have to manually import each Network Device's information.
 
-Confirmation: All network device information is dynamically loaded/generated upon reading the save file.
+Confirmation: All network device information is dynamically loaded/generated upon reading the level file.
 
 Estimated Time: 1 week
 
