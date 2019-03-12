@@ -1,7 +1,7 @@
 # Nathan's User Story
 As a developer, I want the game logic packaged into neat, identifiable functions/classes so that I can easily find and alter parts of the logic.
 
-Confirmation: Game functions (i.e. packet numbers update, basic network devices abilities are implemented, etc)
+Confirmation: Game functions (i.e. packet numbers update, devices switch teams when necessary, packet auto-sending, etc)
 
 Estimated Time: 2 weeks
 
