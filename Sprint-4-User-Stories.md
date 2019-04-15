@@ -11,3 +11,17 @@ User Story 2: As a player I want the score to increment as I am playing a level 
 Confirmation: While playing the game, the local score will increment over time.
 
 Length: 1 Week
+
+#Nathan's User Stories
+
+User Story 1: As a player, I want my campaign progress to save so I don't have to restart the campaign every time I come back.
+
+Confirmation: Campaign progress saves between program runs.
+
+Length: 1 week
+
+User Story 2: As a player, I don't want to have to reselect the device after a team change to gain the ability to send packets.
+
+Confirmation: Packet button usability updates without requiring a reselect of the device.
+
+Length: 1 week
